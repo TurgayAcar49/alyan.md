@@ -1,0 +1,2 @@
+miningi seviyorum
+mining
